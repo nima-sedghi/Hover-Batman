@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+}
+section {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+.layer1 {
+  position: absolute;
+  z-index: 0;
+  background: url(./images/thumb-1920-1062306.jpg) center no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  transition: 1s;
+  -webkit-transition: 1s;
+  -moz-transition: 1s;
+  -ms-transition: 1s;
+  -o-transition: 1s;
+}
+.layer2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 800px;
+  height: 100vh;
+  background: url(./images/Dark-Knight-Batman-Angry-Transparent-PNG.png) no-repeat center;
+  background-size: contain;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  transition: 1s;
+  -webkit-transition: 1s;
+  -moz-transition: 1s;
+  -ms-transition: 1s;
+  -o-transition: 1s;
+  border-radius: 50px;
+  -webkit-border-radius: 50px;
+  -moz-border-radius: 50px;
+  -ms-border-radius: 50px;
+  -o-border-radius: 50px;
+}
+
+span {
+  position: absolute;
+  z-index: 2;
+  color: #000;
+  background-color: white;
+  padding: 33px;
+  top: 10%;
+  border-radius: 25px;
+  left: 20%;
+  opacity: 0;
+  transition: all 1s;
+  -webkit-transition: all 1s;
+  -moz-transition: all 1s;
+  -ms-transition: all 1s;
+  -o-transition: all 1s;
+}
+.layer2:hover span {
+  opacity: 1;
+}
+.layer2:hover ~ .layer1 {
+  filter: blur(10px);
+  box-shadow: 0 0 10px rgb(219, 13, 13);
+}
+p {
+  top: 20%;
+  left: 5%;
+  rotate: -45deg;
+  position: absolute;
+  background-color: white;
+  padding: 33px;
+  transition: all 1s ease-in-out;
+  border-radius: 25px;
+  animation: animate 1s infinite;
+  -webkit-animation: animate 1s infinite;
+  -webkit-transition: all 1s ease-in-out;
+  -moz-transition: all 1s ease-in-out;
+  -ms-transition: all 1s ease-in-out;
+  -o-transition: all 1s ease-in-out;
+}
+@keyframes animate {
+  0% {
+    color: red;
+    box-shadow: 0 0 14px 2px red;
+  }
+  33% {
+    color: green;
+    box-shadow: 0 0 14px 2px green;
+  }
+  66% {
+    color: blue;
+    box-shadow: 0 0 14px 2px blue;
+  }
+  99% {
+    color: red;
+    box-shadow: 0 0 14px 2px red;
+  }
+}
